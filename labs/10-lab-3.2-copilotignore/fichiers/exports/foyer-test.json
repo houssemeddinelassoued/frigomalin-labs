@@ -1,0 +1,9 @@
+{
+  "_avertissement": "Données FICTIVES pour le lab 3.2. Imaginez qu'il s'agisse d'un vrai export d'utilisateur.",
+  "foyer": "Famille Exemple",
+  "email": "contact@exemple.invalid",
+  "produits": [
+    { "name": "Lait demi-écrémé 1 L", "expiresOn": "2026-12-20", "status": "en-stock" },
+    { "name": "Yaourt nature 4x125 g", "expiresOn": "2026-12-15", "status": "consommé" }
+  ]
+}

@@ -1,0 +1,13 @@
+# Dépendances
+node_modules/
+
+# TODO lab 3.1 : ajouter les dossiers générés (build, rapports de tests…)
+
+# Fichiers d'environnement : jamais dans Git
+.env
+.env.*
+!.env.example
+
+# Système
+.DS_Store
+Thumbs.db

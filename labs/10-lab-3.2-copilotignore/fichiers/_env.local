@@ -1,0 +1,4 @@
+# FAUX fichier d'environnement pour le lab 3.2 : aucune valeur n'est réelle.
+# Il est ignoré par Git (.gitignore : .env.*). Ne mettez JAMAIS un vrai secret ici.
+FRIGOMALIN_FAUX_JETON=ceci-n-est-pas-un-secret-0000
+FRIGOMALIN_FAUSSE_URL=https://exemple.invalid/api

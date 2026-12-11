@@ -1,0 +1,14 @@
+{
+  "version": "[…]",
+  "hooks": {
+    "[événement APRÈS un outil]": [
+      {
+        "type": "command",
+        "matcher": "[quels outils ?]",
+        "bash": "[lint avec correction, puis formatage : Linux, macOS]",
+        "powershell": "[la même chose pour Windows]",
+        "timeoutSec": "[…]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+/* Mise en page de la coquille : uniquement des jetons (var(--…)), aucune couleur en dur. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--font-size-m);
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+.app {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.app-header {
+  padding: var(--space-4) var(--space-4) var(--space-2);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: var(--font-size-l);
+  color: var(--color-primary);
+}
+
+.app-header p {
+  margin: var(--space-1) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-s);
+}
+
+.app-main {
+  padding: var(--space-4);
+}
+
+.todo {
+  padding: var(--space-4);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-m);
+  background: var(--color-surface);
+}
+
+.app-nav {
+  position: sticky;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-1);
+  padding: var(--space-2);
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+}
+
+.app-nav button {
+  min-height: 44px;
+  border: 0;
+  border-radius: var(--radius-s);
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  font-size: var(--font-size-s);
+  cursor: pointer;
+}
+
+.app-nav button[aria-current='page'] {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.app-nav button:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}

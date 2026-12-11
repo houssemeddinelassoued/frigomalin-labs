@@ -1,0 +1,9 @@
+{
+  // TODO lab 3.1 : exclure les dossiers générés de l'explorateur (files.exclude)
+  // et des recherches de Copilot (search.exclude). Lequel choisir pour chaque dossier ?
+  "files.exclude": {},
+  "search.exclude": {},
+
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
+}

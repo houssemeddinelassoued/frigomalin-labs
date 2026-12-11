@@ -1,0 +1,132 @@
+{
+  "_lisezmoi": "Catalogue de recettes de FrigoMalin (lab 5.2). Le nom de chaque ingrédient est en minuscules, au singulier : un produit du stock correspond à un ingrédient si son nom le contient (« Yaourt nature 4x125 g » → « yaourt nature »). Les unités sont celles de StockItem (lab 2.3).",
+  "recettes": [
+    {
+      "id": "omelette-fromage",
+      "nom": "Omelette au fromage",
+      "minutes": 10,
+      "ingredients": [
+        { "nom": "œuf", "quantite": 3, "unite": "pièce" },
+        { "nom": "emmental râpé", "quantite": 40, "unite": "g" },
+        { "nom": "lait", "quantite": 50, "unite": "ml" }
+      ]
+    },
+    {
+      "id": "gratin-courgettes",
+      "nom": "Gratin de courgettes",
+      "minutes": 40,
+      "ingredients": [
+        { "nom": "courgette", "quantite": 3, "unite": "pièce" },
+        { "nom": "crème fraîche", "quantite": 200, "unite": "ml" },
+        { "nom": "emmental râpé", "quantite": 80, "unite": "g" },
+        { "nom": "œuf", "quantite": 2, "unite": "pièce" }
+      ]
+    },
+    {
+      "id": "pates-carbonara",
+      "nom": "Pâtes à la carbonara",
+      "minutes": 20,
+      "ingredients": [
+        { "nom": "pâtes", "quantite": 400, "unite": "g" },
+        { "nom": "lardons", "quantite": 200, "unite": "g" },
+        { "nom": "œuf", "quantite": 3, "unite": "pièce" },
+        { "nom": "parmesan", "quantite": 50, "unite": "g" }
+      ]
+    },
+    {
+      "id": "quiche-lorraine",
+      "nom": "Quiche lorraine",
+      "minutes": 50,
+      "ingredients": [
+        { "nom": "pâte brisée", "quantite": 1, "unite": "pièce" },
+        { "nom": "lardons", "quantite": 200, "unite": "g" },
+        { "nom": "œuf", "quantite": 3, "unite": "pièce" },
+        { "nom": "crème fraîche", "quantite": 200, "unite": "ml" }
+      ]
+    },
+    {
+      "id": "salade-tomates-mozzarella",
+      "nom": "Salade tomates mozzarella",
+      "minutes": 10,
+      "ingredients": [
+        { "nom": "tomate", "quantite": 4, "unite": "pièce" },
+        { "nom": "mozzarella", "quantite": 125, "unite": "g" },
+        { "nom": "basilic", "quantite": 1, "unite": "pièce" }
+      ]
+    },
+    {
+      "id": "soupe-legumes",
+      "nom": "Soupe de légumes",
+      "minutes": 35,
+      "ingredients": [
+        { "nom": "carotte", "quantite": 4, "unite": "pièce" },
+        { "nom": "pomme de terre", "quantite": 3, "unite": "pièce" },
+        { "nom": "poireau", "quantite": 1, "unite": "pièce" },
+        { "nom": "bouillon de légumes", "quantite": 1, "unite": "L" }
+      ]
+    },
+    {
+      "id": "croque-monsieur",
+      "nom": "Croque-monsieur",
+      "minutes": 15,
+      "ingredients": [
+        { "nom": "pain de mie", "quantite": 8, "unite": "pièce" },
+        { "nom": "jambon", "quantite": 4, "unite": "pièce" },
+        { "nom": "emmental râpé", "quantite": 100, "unite": "g" },
+        { "nom": "beurre", "quantite": 30, "unite": "g" }
+      ]
+    },
+    {
+      "id": "riz-cantonais",
+      "nom": "Riz cantonais",
+      "minutes": 25,
+      "ingredients": [
+        { "nom": "riz", "quantite": 300, "unite": "g" },
+        { "nom": "jambon", "quantite": 2, "unite": "pièce" },
+        { "nom": "œuf", "quantite": 2, "unite": "pièce" },
+        { "nom": "petits pois", "quantite": 150, "unite": "g" }
+      ]
+    },
+    {
+      "id": "poulet-curry",
+      "nom": "Poulet au curry et lait de coco",
+      "minutes": 30,
+      "ingredients": [
+        { "nom": "blanc de poulet", "quantite": 400, "unite": "g" },
+        { "nom": "lait de coco", "quantite": 400, "unite": "ml" },
+        { "nom": "oignon", "quantite": 1, "unite": "pièce" },
+        { "nom": "riz", "quantite": 250, "unite": "g" }
+      ]
+    },
+    {
+      "id": "smoothie-banane",
+      "nom": "Smoothie banane et yaourt",
+      "minutes": 5,
+      "ingredients": [
+        { "nom": "banane", "quantite": 2, "unite": "pièce" },
+        { "nom": "yaourt nature", "quantite": 2, "unite": "pièce" },
+        { "nom": "lait", "quantite": 200, "unite": "ml" }
+      ]
+    },
+    {
+      "id": "pain-perdu",
+      "nom": "Pain perdu",
+      "minutes": 15,
+      "ingredients": [
+        { "nom": "pain", "quantite": 1, "unite": "pièce" },
+        { "nom": "œuf", "quantite": 2, "unite": "pièce" },
+        { "nom": "lait", "quantite": 250, "unite": "ml" },
+        { "nom": "beurre", "quantite": 20, "unite": "g" }
+      ]
+    },
+    {
+      "id": "compote-pommes",
+      "nom": "Compote de pommes",
+      "minutes": 25,
+      "ingredients": [
+        { "nom": "pomme", "quantite": 6, "unite": "pièce" },
+        { "nom": "sucre", "quantite": 30, "unite": "g" }
+      ]
+    }
+  ]
+}

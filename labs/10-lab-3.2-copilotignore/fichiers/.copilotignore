@@ -1,0 +1,12 @@
+# .copilotignore : syntaxe de .gitignore. Pas de négation « ! » : on n'y ré-inclut rien.
+
+# 1. Secrets et configuration locale
+# …
+
+# 2. Données réelles d'utilisateurs (exports de test)
+# …
+
+# 3. Fichiers volumineux sans valeur pour l'IA
+# …
+
+# À trancher : ce fichier suffit-il ? (réponse dans labs/10-lab-3.2-copilotignore/conclusion.md)
